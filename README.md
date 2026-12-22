@@ -11,8 +11,15 @@ Calibrate a DJI gimbal after a repair or replacement, from one desktop app for W
 | `AAT-Gimbal-Calibration-macOS.dmg` | Mac with M1 or newer, macOS 13 or later |
 | `AAT-Gimbal-Calibration-macOS-Intel.dmg` | Mac with an Intel processor, macOS 13 or later |
 
-Connecting a drone, detecting its model and the demo are free. Calibrating needs an AAT subscription: 3 months for 1
-computer, 6 months for 2, 12 months for 3, or lifetime for 5. Get one at [AATAllAboutTech.com](https://aatallabouttech.com).
+Connecting a drone, detecting its model and the demo are free. Calibrating needs an AAT subscription. Get one at
+[AATAllAboutTech.com](https://aatallabouttech.com).
+
+| Plan | Price | Computers |
+|---|---|---|
+| 3 months | $29 | 1 |
+| 6 months | $50 | 2 |
+| 12 months | $90 | 3 |
+| Lifetime | $399 | 5 |
 
 **First start.** The app is not code-signed yet. On Windows, choose **More info**, then **Run anyway**. On a Mac, drag the app
 to **Applications**, try to open it once, then choose **Open Anyway** in **System Settings > Privacy & Security**.
